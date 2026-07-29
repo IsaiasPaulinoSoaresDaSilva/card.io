@@ -2,6 +2,8 @@
 
 ### Clinical imaging, with a second set of eyes.
 
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-teal.svg)](LICENSE)
+
 **card.io** é uma plataforma de apoio à leitura de Angiotomografia de
 Coronárias (CCTA). Ela organiza o fluxo de exames, disponibiliza o viewer DICOM
 e prepara sugestões estruturadas para revisão profissional.
